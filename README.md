@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi there! 👋 I'm C Lucky, a passionate and curious tech enthusiast pursuing my B.Tech.<br>🚀 I’m deeply interested in:<br>Artificial Intelligence & Machine Learning<br>Data Science & Analytics<br>Cybersecurity<br>Problem Solving & Competitive Programming<br>Building Real-World Tech Solutions
+Hi there! 👋 I'm C Lakshman, a passionate and curious tech enthusiast pursuing my B.Tech.<br>🚀 I’m deeply interested in:<br>Artificial Intelligence & Machine Learning<br>Data Science & Analytics<br>Cybersecurity<br>Problem Solving & Competitive Programming<br>Building Real-World Tech Solutions
 
 
 ## 🌐 Socials:
